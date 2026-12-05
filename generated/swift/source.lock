@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source_package": "radroots_sdk_ffi",
   "source_version": "0.1.0-alpha",
-  "source_sha256": "0f1937affa598f045cdb60ec30452e6ef0ea85cc6643a1fe346492d3c4c663ed",
+  "source_sha256": "6314f3deabad2b90337faca4f8b5c47e156190a46c15b48f6e1300a50078a8cf",
   "generator": "radroots_ffi_bindgen",
   "generator_version": "0.32.2+radroots-native-v2",
   "language": "swift",

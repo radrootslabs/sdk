@@ -1,7 +1,7 @@
 {
   "schema": "radroots.sdk.generated-package-licenses.v1",
   "source_repository": "https://github.com/radrootslabs/lib",
-  "source_revision": "e55c1749902811732167a2ce5c099e22e964624f",
+  "source_revision": "55e519731aca3e6fcb573e75b20961c34256befc",
   "files": [
     {
       "name": "LICENSE-APACHE",
