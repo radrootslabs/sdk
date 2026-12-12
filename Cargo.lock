@@ -462,7 +462,7 @@ dependencies = [
 [[package]]
 name = "radroots_blossom"
 version = "0.1.0-alpha"
-source = "git+https://github.com/radrootslabs/lib?rev=05195328a9c6418704f72d8a9e490db2a7deac2f#05195328a9c6418704f72d8a9e490db2a7deac2f"
+source = "git+https://github.com/radrootslabs/lib?rev=9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1#9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1"
 dependencies = [
  "mediatype",
  "serde",
@@ -474,7 +474,7 @@ dependencies = [
 [[package]]
 name = "radroots_core"
 version = "0.1.0-alpha"
-source = "git+https://github.com/radrootslabs/lib?rev=05195328a9c6418704f72d8a9e490db2a7deac2f#05195328a9c6418704f72d8a9e490db2a7deac2f"
+source = "git+https://github.com/radrootslabs/lib?rev=9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1#9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1"
 dependencies = [
  "rust_decimal",
  "serde",
@@ -483,7 +483,7 @@ dependencies = [
 [[package]]
 name = "radroots_domain"
 version = "0.1.0-alpha"
-source = "git+https://github.com/radrootslabs/lib?rev=05195328a9c6418704f72d8a9e490db2a7deac2f#05195328a9c6418704f72d8a9e490db2a7deac2f"
+source = "git+https://github.com/radrootslabs/lib?rev=9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1#9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1"
 dependencies = [
  "jiff-tzdb",
  "radroots_identity",
@@ -494,7 +494,7 @@ dependencies = [
 [[package]]
 name = "radroots_event"
 version = "0.1.0-alpha"
-source = "git+https://github.com/radrootslabs/lib?rev=05195328a9c6418704f72d8a9e490db2a7deac2f#05195328a9c6418704f72d8a9e490db2a7deac2f"
+source = "git+https://github.com/radrootslabs/lib?rev=9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1#9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1"
 dependencies = [
  "hex",
  "jiff-tzdb",
@@ -512,7 +512,7 @@ dependencies = [
 [[package]]
 name = "radroots_event_codec"
 version = "0.1.0-alpha"
-source = "git+https://github.com/radrootslabs/lib?rev=05195328a9c6418704f72d8a9e490db2a7deac2f#05195328a9c6418704f72d8a9e490db2a7deac2f"
+source = "git+https://github.com/radrootslabs/lib?rev=9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1#9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1"
 dependencies = [
  "hex",
  "radroots_blossom",
@@ -529,7 +529,7 @@ dependencies = [
 [[package]]
 name = "radroots_identity"
 version = "0.1.0-alpha"
-source = "git+https://github.com/radrootslabs/lib?rev=05195328a9c6418704f72d8a9e490db2a7deac2f#05195328a9c6418704f72d8a9e490db2a7deac2f"
+source = "git+https://github.com/radrootslabs/lib?rev=9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1#9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1"
 dependencies = [
  "k256",
  "serde",
@@ -539,7 +539,7 @@ dependencies = [
 [[package]]
 name = "radroots_protocol"
 version = "0.1.0-alpha"
-source = "git+https://github.com/radrootslabs/lib?rev=05195328a9c6418704f72d8a9e490db2a7deac2f#05195328a9c6418704f72d8a9e490db2a7deac2f"
+source = "git+https://github.com/radrootslabs/lib?rev=9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1#9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1"
 dependencies = [
  "radroots_domain",
  "radroots_identity",
@@ -551,7 +551,7 @@ dependencies = [
 [[package]]
 name = "radroots_sdk"
 version = "0.1.0-alpha"
-source = "git+https://github.com/radrootslabs/lib?rev=05195328a9c6418704f72d8a9e490db2a7deac2f#05195328a9c6418704f72d8a9e490db2a7deac2f"
+source = "git+https://github.com/radrootslabs/lib?rev=9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1#9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1"
 dependencies = [
  "radroots_core",
  "radroots_event",
@@ -574,7 +574,7 @@ dependencies = [
 [[package]]
 name = "radroots_signing"
 version = "0.1.0-alpha"
-source = "git+https://github.com/radrootslabs/lib?rev=05195328a9c6418704f72d8a9e490db2a7deac2f#05195328a9c6418704f72d8a9e490db2a7deac2f"
+source = "git+https://github.com/radrootslabs/lib?rev=9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1#9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1"
 dependencies = [
  "hex",
  "radroots_domain",
@@ -589,7 +589,7 @@ dependencies = [
 [[package]]
 name = "radroots_storage"
 version = "0.1.0-alpha"
-source = "git+https://github.com/radrootslabs/lib?rev=05195328a9c6418704f72d8a9e490db2a7deac2f#05195328a9c6418704f72d8a9e490db2a7deac2f"
+source = "git+https://github.com/radrootslabs/lib?rev=9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1#9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1"
 dependencies = [
  "radroots_domain",
  "radroots_event",
@@ -604,7 +604,7 @@ dependencies = [
 [[package]]
 name = "radroots_trade"
 version = "0.1.0-alpha"
-source = "git+https://github.com/radrootslabs/lib?rev=05195328a9c6418704f72d8a9e490db2a7deac2f#05195328a9c6418704f72d8a9e490db2a7deac2f"
+source = "git+https://github.com/radrootslabs/lib?rev=9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1#9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1"
 dependencies = [
  "hex",
  "radroots_core",
@@ -618,7 +618,7 @@ dependencies = [
 [[package]]
 name = "radroots_transport"
 version = "0.1.0-alpha"
-source = "git+https://github.com/radrootslabs/lib?rev=05195328a9c6418704f72d8a9e490db2a7deac2f#05195328a9c6418704f72d8a9e490db2a7deac2f"
+source = "git+https://github.com/radrootslabs/lib?rev=9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1#9f6137b16d519f3fa5d3acbf40b6e4e79e4280a1"
 dependencies = [
  "radroots_event",
  "radroots_identity",
@@ -714,9 +714,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.151"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c841b55ecdae098c80dcae9cf767f6f8a0c2cdb3416bbef72181df4d0fe73f14"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
